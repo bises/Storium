@@ -27,3 +27,18 @@ yarn-error.log*
 # VSCode
 .vscode/
 packages/backend/ca-bundle.crt
+
+# Build outputs
+**/dist/
+**/build/
+*.tsbuildinfo
+
+# Local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.key
+*.pem
+*.crt
+auth-*.json
